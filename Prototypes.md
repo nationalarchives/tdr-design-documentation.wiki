@@ -1,4 +1,4 @@
-At the current (pre-beta) stage of TDR development we have multiple coded prototypes in use. We also have a [[series of historic prototypes|Prototypes  & design decision - historic]] for early  built in Axure and using GDS prototyping kit. 
+At the current (pre-beta) stage of TDR development we have multiple coded prototypes in use. We also have a [[series of historic prototypes|Prototypes & design decision (historic)]] for early  built in Axure and using GDS prototyping kit. 
 
 The most up to date and active prototypes serve mulitple uses: review, testing and dev integration. They are all built using GDS Prototyping Kit and are differnt branches of the [TDR Prototype Github repo](https://github.com/nationalarchives/tdr-prototype).
 

@@ -30,9 +30,13 @@ And these are the assisstive technologies you are encouraged to test with:
 ## NVDA on Windows
 <a href="https://user-images.githubusercontent.com/500616/196993221-2a9f2aad-9d6e-4326-a72f-a7b2e6c2bba3.mov" target="_blank">Watch video in new tab</a>
 
-# Comments
+# Comments & Caveats
 
-The screenreader interpretation is far from perfect. e.g. It reads elements differently when going from child to parent than from sibling to sibling. It doesn't consistently announce the amount of items in a set. 
+**To Do - testing on mobile devices**
 
-Other improvements we can work on include the announcement of directories and the actions available to open them (e.g. click right arrow). 
+It is still quite verbose, giving quite a bit of extra information on each item that is navigated to. It is therefore quite challenging to use with screenreaders but this might be the expected behaviour. More testing needed to understand the acceptable standards when it comes to a complex UI and set of interactions.
+
+Sometimes the screenreader interpretation is imperfect. e.g. It reads elements differently when going from child to parent than from sibling to sibling. It doesn't consistently announce the amount of items in a set. 
+
+We might look into other improvements, for example, including the announcement of directories and the actions available to open them (e.g. click right arrow). 
 

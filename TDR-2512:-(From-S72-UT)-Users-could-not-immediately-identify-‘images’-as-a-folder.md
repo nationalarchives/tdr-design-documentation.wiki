@@ -1,7 +1,8 @@
 After doing some research into accessible SVGs I decided to go with this pattern
 
-`<img class="lightbulb" role="img" src="https://upload.wikimedia.org/wikipedia/commons/2/2b/BulbIcon.svg" alt="Lightbulb moment!" />`
+`<img class="govuk-tna-tree__svg-directory" role="img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 22'%3E%3Cpath fill='%23000' d='M22 3.5H10.683L8.758.85a1.667 1.667 0 0 0-1.35-.683H2A1.667 1.667 0 0 0 .333 1.833v18.334A1.667 1.667 0 0 0 2 21.833h20a1.667 1.667 0 0 0 1.667-1.666v-15A1.666 1.666 0 0 0 22 3.5Zm0 16.667H2V6.833h6.092a1.667 1.667 0 0 0 1.666-1.666H2V1.833h5.408l2.175 2.992a.833.833 0 0 0 .675.342H22v15Z'/%3E%3C/svg%3E" alt="Directory"/>`
 
-as documented in this detailed article about accessible SVG patterns:
-
+The use of `role` is  documented in this detailed article about accessible SVG patterns:
 [Creating Accessible SVGs | Deque](https://www.deque.com/blog/creating-accessible-svgs/)
+
+I choose to base64 encode the image because it's very small and reduces page requests. The original SVG file is included in the prototype images directory if it is needed.

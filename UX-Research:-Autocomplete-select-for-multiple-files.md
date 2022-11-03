@@ -11,7 +11,7 @@ There is an Accessible Autocomplete component ([Github](https://github.com/alpha
 
 This, however, doesn't include the ability to select multiple options. 
 
-## Multi-select accessibility focussed, but not maintained
+## Multi-select accessibility focussed, but not actively maintained
 
 Github user [mynamesleaon](https://github.com/mynamesleon/) has built upon the Accessible Autocomplete module making his own called [Aria Autocomplete](https://github.com/mynamesleon/aria-autocomplete), which includes multiple file selection. Similarly to Accessible Autocomplete it can progressively enhance already rendered HTML checkboxes or selects. It has an accessibility focus ("Use of ARIA attributes, custom screen reader announcements, and testing with assistive technologies") but isn't being maintained activley compared to the GDS/alphagov predecessor. 
 

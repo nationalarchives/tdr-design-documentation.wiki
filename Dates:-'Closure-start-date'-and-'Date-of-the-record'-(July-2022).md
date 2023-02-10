@@ -8,6 +8,8 @@
 | ------------- | 
 |![Screenshot 2023-02-10 at 11 15 40](https://user-images.githubusercontent.com/500616/218091137-0f700a31-793a-4307-987b-0abce077422c.png) |
 
+
+## Reflections
 - Using 'Date last modified' as field title was confusing and misleading
 - The field itself would override DLM, not replace it. DLM acts as a suggested value. 
 - The dropdown technically would allow a date value to be added but is also quite confusing and didn't allow multiple dates. 

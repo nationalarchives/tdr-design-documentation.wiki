@@ -38,7 +38,7 @@ Not sure of exact naming conventions but adding all date values I've heard menti
 
 ### Jan-Feb 2023 - Public beta MVP
 [[Dates: 'Closure start date' and 'Date of the record' (Jan-Feb 2023)]]  
-([TDR-2900](https://national-archives.atlassian.net/browse/TDR-2900))
+([Jira issue TDR-2900](https://national-archives.atlassian.net/browse/TDR-2900))
 
 ### Feb 2023 onwards / Post public beta
 [[Dates: 'Closure start date' and 'Date of the record' (Post-public beta)]]  

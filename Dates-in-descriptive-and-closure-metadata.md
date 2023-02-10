@@ -1,7 +1,6 @@
-Within TDR there are two metadata sections that require date information. 
+Within TDR there are two metadata sections where we offer the user opportunties to enter date information. 
 - Descriptive metadata, where the user is offered the chance to provide optional date information about any record
 - Closure metadata, where there is a requirement for a closure start date if a file is marked as closed
-
 
 # Database values 
 
@@ -26,9 +25,7 @@ Not sure of exact naming conventions but adding all date values/fields I've hear
 * Date field on Discovery (and dlm is not displayed)
 * If a transfer has some end_date’s populated but not all, then dlm is used where end_date is not provided.
 
-
 # Designs and User Research
-
 
 ### Designs - July 2022
 

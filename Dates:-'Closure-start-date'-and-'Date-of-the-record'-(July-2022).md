@@ -1,4 +1,4 @@
-**Descriptive metadata - Date of the record (previously 'Date last modified')**
+## Final outcome
 
 | |
 | ------------- |

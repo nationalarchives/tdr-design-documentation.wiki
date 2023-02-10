@@ -1,3 +1,4 @@
+# Sep-Nov 2022 - [Jira issue TDR-2398](https://national-archives.atlassian.net/browse/TDR-2398)
 
 **Descriptive metadata - Date of the record**
 

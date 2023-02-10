@@ -4,7 +4,7 @@ This page of the wiki will signpost toward the most useful, active or up to date
 - [[Dates in descriptive and closure metadata]]
 
 
-# Decision log by jira
+# Decision log by jira issue
 
 ## Sprint 74
 - [[TDR 2512: Ensuring user can add description and alternative description (AM5.1.1.1, AM5.1.1.1.1 & AM5.2.1.1)]]

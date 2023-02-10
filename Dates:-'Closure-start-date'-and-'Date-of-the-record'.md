@@ -27,20 +27,28 @@ Not sure of exact naming conventions but adding all date values I've heard menti
 # Designs and UR
 
 
-### July 2022
+### Designs July 2022
 
 [[Dates: 'Closure start date' and 'Date of the record' (July 2022)]]  
 ([Git commit](https://github.com/nationalarchives/tdr-prototype/commit/c51d277b74fa7344ffd58ad61c9dffa1e775b9df#diff-16eb40f15992dc36495e67c80ec57be375555c2e3e1ef0b93dd1a13bb9133444))
 
-### Sep-Nov 2022 
+### Designs Sep-Nov 2022 
 [[Dates: 'Closure start date' and 'Date of the record' (Sep-Nov 2022)]]  
 ([Jira issue TDR-2398](https://national-archives.atlassian.net/browse/TDR-2398))
 
-### Jan-Feb 2023 - Public beta MVP
-[[Dates: 'Closure start date' and 'Date of the record' (Jan-Feb 2023)]]  
-([Jira issue TDR-2900](https://national-archives.atlassian.net/browse/TDR-2900))
+### User Research Sprint 76 (Nov 2022)
+[[Dates: User Research Sprint 76]]
 
-### Feb 2023 onwards / Post public beta
-[[Dates: 'Closure start date' and 'Date of the record' (Post-public beta)]]  
+
+From here we have branched the dates work in pre- and post- public beta.
+
+### Public beta MVP
+- [TDR-2900 - Closure & Descriptive Main forms (AM5.1.1.1/AM5.2.1.1) - Closure start date & Date of the Record - Public Beta MVP](https://national-archives.atlassian.net/browse/TDR-2900)
+
+### Post public beta
+- [TDR-2869 - Descriptive metadata main form (AM5.2.1.1) - Date of the record  (UT Sprint 76)](https://national-archives.atlassian.net/browse/TDR-2869)
+- [TDR-2867 - Closure metadata main form (AM5.1.1.1) - Closure start date (UT Sprint 76)](https://national-archives.atlassian.net/browse/TDR-2867)
+
+
 
 

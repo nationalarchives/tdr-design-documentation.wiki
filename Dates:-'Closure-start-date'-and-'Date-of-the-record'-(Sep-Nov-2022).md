@@ -1,6 +1,6 @@
 # Sep-Nov 2022 
 
-### Requirements
+## Requirements
 
 - [Jira issue TDR-2398](https://national-archives.atlassian.net/browse/TDR-2398)
 
@@ -9,7 +9,14 @@ User need to provide accurate date information associated with this record
 - User needs to be able to change to a more accurate or appropriate specific single date
 - User needs to be able to specify a date range
 
-### Outcomes
+
+## Final outcome
+
+| ![Screenshot 2023-02-10 at 13 38 02](https://user-images.githubusercontent.com/500616/218108259-f65a94d6-7cd3-44e4-990e-a99c100fe9d5.png)|
+| - |
+
+
+## Iterations v1 to v5
 
 - [Miro board](https://miro.com/app/board/uXjVPGVZS3Y=/)
 

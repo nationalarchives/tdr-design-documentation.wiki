@@ -29,18 +29,18 @@ Not sure of exact naming conventions but adding all date values I've heard menti
 
 ### July 2022
 
-[[Dates: 'Closure start date' and 'Date of the record' (July 2022)]]
+[[Dates: 'Closure start date' and 'Date of the record' (July 2022)]]  
 ([Git commit](https://github.com/nationalarchives/tdr-prototype/commit/c51d277b74fa7344ffd58ad61c9dffa1e775b9df#diff-16eb40f15992dc36495e67c80ec57be375555c2e3e1ef0b93dd1a13bb9133444))
 
 ### Sep-Nov 2022 
-[[Dates: 'Closure start date' and 'Date of the record' (Sep-Nov 2022)]]
+[[Dates: 'Closure start date' and 'Date of the record' (Sep-Nov 2022)]]  
 ([Jira issue TDR-2398](https://national-archives.atlassian.net/browse/TDR-2398))
 
 ### Jan-Feb 2023 - Public beta MVP
-[[Dates: 'Closure start date' and 'Date of the record' (Jan-Feb 2023)]]
+[[Dates: 'Closure start date' and 'Date of the record' (Jan-Feb 2023)]]  
 ([TDR-2900](https://national-archives.atlassian.net/browse/TDR-2900))
 
 ### Feb 2023 onwards / Post public beta
-[[Dates: 'Closure start date' and 'Date of the record' (Post-public beta)]]
+[[Dates: 'Closure start date' and 'Date of the record' (Post-public beta)]]  
 
 

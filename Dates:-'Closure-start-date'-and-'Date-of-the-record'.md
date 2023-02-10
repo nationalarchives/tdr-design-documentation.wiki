@@ -27,28 +27,28 @@ Not sure of exact naming conventions but adding all date values/fields I've hear
 * If a transfer has some end_date’s populated but not all, then dlm is used where end_date is not provided.
 
 
-# Designs and UR
+# Designs and User Research
 
 
-### Designs July 2022
+### Designs - July 2022
 
 [[Dates: 'Closure start date' and 'Date of the record' (July 2022)]]  
 ([Git commit](https://github.com/nationalarchives/tdr-prototype/commit/c51d277b74fa7344ffd58ad61c9dffa1e775b9df#diff-16eb40f15992dc36495e67c80ec57be375555c2e3e1ef0b93dd1a13bb9133444))
 
-### Designs Sep-Nov 2022 
+### Designs - Sep to Nov 2022 
 [[Dates: 'Closure start date' and 'Date of the record' (Sep-Nov 2022)]]  
 ([Jira issue TDR-2398](https://national-archives.atlassian.net/browse/TDR-2398))
 
-### User Research Sprint 76 (Nov 2022)
+### User Research - Sprint 76 / Nov 2022
 [[Dates: User Research Sprint 76]]
 
 
 From here we have branched the dates work in pre- and post- public beta.
 
-### Public beta MVP
+### Designs - Public beta MVP
 - [TDR-2900 - Closure & Descriptive Main forms (AM5.1.1.1/AM5.2.1.1) - Closure start date & Date of the Record - Public Beta MVP](https://national-archives.atlassian.net/browse/TDR-2900)
 
-### Post public beta
+### Designs - Post public beta
 - [TDR-2869 - Descriptive metadata main form (AM5.2.1.1) - Date of the record  (UT Sprint 76)](https://national-archives.atlassian.net/browse/TDR-2869)
 - [TDR-2867 - Closure metadata main form (AM5.1.1.1) - Closure start date (UT Sprint 76)](https://national-archives.atlassian.net/browse/TDR-2867)
 

@@ -12,7 +12,7 @@ Not sure of exact naming conventions but adding all date values/fields I've hear
 - `end_date` - Currently handled in 'Date of the Record' component in Descriptive metadata section. Used to indicate last change to the record as shown on discovery. Highly likely to be the same as `closure_start_date` if file is closed.
 - `closure_start_date` - Handled in 'Closure start date' component in Closure metadata section. If record is closed then this field (which is separate from 'end_date' in the UI) is mandatory.  
 
-## Date created
+**Date created**
 - ~~`date_created`~~ - I'm not sure where this comes from, perhaps the wording on previous design but it has mostly been noted as problematic or redundant.
   - > "I think date_created and date_range are redundant fields if you’re asking for manual population, since you determine that from start_date (for date_created) and from the combination of date fields as described above if for date_range." from Anna 
   - > "I think calling it ‘date of creation’ is confusing, as you could have a meaningful date last modified, and a ‘date created’ (and if you provided both, this would be a date range)." from Rachael

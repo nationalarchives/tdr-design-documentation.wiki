@@ -32,11 +32,11 @@ Not sure of exact naming conventions but adding all date values/fields I've hear
 
 ### Designs - July 2022
 
-[[Dates: 'Date last modified' (July 2022)]]  
+[[Dates: Designs for 'Date last modified' (July 2022)]]  
 ([Git commit](https://github.com/nationalarchives/tdr-prototype/commit/c51d277b74fa7344ffd58ad61c9dffa1e775b9df#diff-16eb40f15992dc36495e67c80ec57be375555c2e3e1ef0b93dd1a13bb9133444))
 
 ### Designs - Sep to Nov 2022 
-[[Dates: 'Closure start date' and 'Date of the record' (Sep-Nov 2022)]]  
+[[Dates: Designs for 'Closure start date' and 'Date of the record' (Sep-Nov 2022)]]  
 ([Jira issue TDR-2398](https://national-archives.atlassian.net/browse/TDR-2398))
 
 ### User Research - Sprint 76 / Nov 2022

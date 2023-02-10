@@ -1,11 +1,17 @@
-# Sep-Nov 2022 - [Jira issue TDR-2398](https://national-archives.atlassian.net/browse/TDR-2398)
+# Sep-Nov 2022 
 
-**Descriptive metadata - Date of the record**
+### Requirements
+
+- [Jira issue TDR-2398](https://national-archives.atlassian.net/browse/TDR-2398)
 
 User need to provide accurate date information associated with this record
 - User needs to be offered the Date Last Modified as the ‘Date of the Record’ to be shown in Discovery. 
 - User needs to be able to change to a more accurate or appropriate specific single date
 - User needs to be able to specify a date range
+
+### Outcomes
+
+- [Miro board](https://miro.com/app/board/uXjVPGVZS3Y=/)
 
 #### V01 
 | ![Screenshot 2022-11-07 at 16-58-08 Add descriptive metadata](https://user-images.githubusercontent.com/500616/218094222-1986f3e7-f463-4e63-a8fa-ccefcfdeb009.png)  |

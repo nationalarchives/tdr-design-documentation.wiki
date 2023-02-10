@@ -1,7 +1,7 @@
 This page of the wiki will signpost toward the most useful, active or up to date pages:
 
 # Decision log by feature
-- [[Dates - 'Closure start date' and 'Date of the record']]
+- [[Dates: 'Closure start date' and 'Date of the record']]
 
 
 # Decision log by jira

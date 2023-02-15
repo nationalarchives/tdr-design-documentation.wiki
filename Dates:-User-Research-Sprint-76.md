@@ -2,7 +2,7 @@
 
 ### AM5.2.1.1 - Date of the Record
 
-Feedback on these designs from [[Sep-Nov 2022|Dates: 'Closure start date' and 'Date of the record' (Sep-Nov 2022)]].
+Feedback on these designs from [[Sep-Nov 2022|Dates: Designs for 'Closure start date' and 'Date of the record' (Sep Nov 2022)]].
 
 | ![Screenshot 2023-02-10 at 13 38 02](https://user-images.githubusercontent.com/500616/218108259-f65a94d6-7cd3-44e4-990e-a99c100fe9d5.png)|
 | - |

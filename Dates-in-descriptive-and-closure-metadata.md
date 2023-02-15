@@ -2,7 +2,7 @@ Within TDR there are two metadata sections where we offer the user opportunties 
 - Descriptive metadata, where the user is offered the chance to provide optional date information about any record
 - Closure metadata, where there is a requirement for a closure start date if a file is marked as closed
 
-# Provided Fields / Database values
+# Fields / Database values
 
 Not sure of exact naming conventions but adding all date values/fields I've heard mentioned in relation to these UI components.
 
